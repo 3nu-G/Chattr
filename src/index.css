@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+.prose .math-inline {
+  color: inherit;
+  font-size: 1.1em;
+}
+
+.prose .math-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 1em 0;
+}
+
+.thinking-block {
+  border-left: 2px solid #6366f1;
+  padding-left: 1rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  color: #6b7280;
+  font-size: 0.9em;
+  font-style: italic;
+}

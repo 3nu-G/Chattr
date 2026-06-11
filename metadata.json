@@ -1,0 +1,6 @@
+{
+  "name": "OpenWebUI BYOK Clone",
+  "description": "A fully functional, responsive Termux-compatible OpenWebUI / ChatGPT clone that allows users to Bring Their Own Key (BYOK) stored entirely locally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
